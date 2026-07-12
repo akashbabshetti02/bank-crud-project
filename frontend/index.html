@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>Create Account</h2>
+    <input type="text"  id="name" placeholder="Name:">
+    <input type="email" id="email" placeholder="Email:">
+    <input type="number" id="balance" placeholder="Balance:">
+    <button onclick="createAccount()">Save</button>
+    <hr>
+    <h2>Get All Account</h2>
+    <button onclick="getAllAccounts()">Get All</button>  
+    <div id="accounts"></div> 
+    <hr>
+    <h2>Get Account By Id</h2>
+    <input type="number" id="searchId" placeholder="Enter Id">
+    <button onclick="getAccountById()">Get By Id</button> 
+    <div id="accounts"></div>
+    <hr>
+    <h2>update Account</h2>
+    <input type="number" id="updateId" placeholder="Id">
+    <input type="text"  id="updateName" placeholder="Name:">
+    <input type="email" id="updateEmail" placeholder="Email:">
+    <input type="number" id="updateBalance" placeholder="Balance:">
+    <button onclick="updateAccount()">Update</button>
+    <hr>
+    <h2>Delete Account</h2>
+    <input type="number" id="deleteId" placeholder="Id">
+    <button onclick="deleteAccount()">Delete</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
